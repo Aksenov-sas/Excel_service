@@ -41,6 +41,7 @@ func (h *UploadHandler) HandleUpload(c *gin.Context) {
 	}
 
 	// Get file from form
+
 	file, fileHeader, err := c.Request.FormFile("file")
 	if err != nil {
 		c.JSON(http.StatusBadRequest, gin.H{"error": "No file provided"})
