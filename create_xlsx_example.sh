@@ -1,0 +1,38 @@
+#!/bin/bash
+# Скрипт для создания примера Excel файла с помощью python (если установлен)
+
+echo "Для создания файла material_tests_example.xlsx выполните следующие шаги:"
+
+echo ""
+echo "Вариант 1: Использование Python (если установлен pandas и openpyxl):"
+echo "pip install pandas openpyxl"
+echo "python3 -c \""
+echo "import pandas as pd"
+echo "data = {"
+echo "    'Образец': ['Сталь 09Г2С', 'Алюминий Д16', 'Титан ВТ1-0', 'Нерж.сталь 12Х18Н10Т', 'Магний МЛ5'],"
+echo "    'Предел прочности, МПа': [450.5, 280.0, 850.2, 520.8, 180.0],"
+echo "    'Температура, °C': [20, 100, -40, 200, 25],"
+echo "    'Результат': ['OK', 'Сломан', 'OK', 'OK', 'Сломан']"
+echo "}"
+echo "df = pd.DataFrame(data)"
+echo "df.to_excel('material_tests_example.xlsx', index=False)"
+echo "print('Файл material_tests_example.xlsx создан')"
+echo "\""
+
+echo ""
+echo "Вариант 2: Ручное создание файла в Excel или Google Sheets"
+echo "1. Откройте Excel или Google Sheets"
+echo "2. Создайте таблицу с заголовками:"
+echo "   - Образец"
+echo "   - Предел прочности, МПа"
+echo "   - Температура, °C"
+echo "   - Результат"
+echo "3. Заполните таблицу примерами данных как в material_tests_example.csv"
+echo "4. Сохраните файл как material_tests_example.xlsx"
+
+echo ""
+echo "Структура таблицы:"
+echo "- Поле 'Образец': текстовое поле (например, 'Сталь 09Г2С')"
+echo "- Поле 'Предел прочности, МПа': числовое поле (например, 450.5)"
+echo "- Поле 'Температура, °C': числовое поле (например, 20 или -40)"
+echo "- Поле 'Результат': значение из списка 'OK' или 'Сломан'"

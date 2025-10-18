@@ -1,0 +1,34 @@
+{
+  "material_tests": [
+    {
+      "sample": "Сталь 09Г2С",
+      "strength": 450.5,
+      "temperature": 20,
+      "result": "OK"
+    },
+    {
+      "sample": "Алюминий Д16",
+      "strength": 280.0,
+      "temperature": 100,
+      "result": "Сломан"
+    },
+    {
+      "sample": "Титан ВТ1-0",
+      "strength": 850.2,
+      "temperature": -40,
+      "result": "OK"
+    },
+    {
+      "sample": "Нерж.сталь 12Х18Н10Т",
+      "strength": 520.8,
+      "temperature": 200,
+      "result": "OK"
+    },
+    {
+      "sample": "Магний МЛ5",
+      "strength": 180.0,
+      "temperature": 25,
+      "result": "Сломан"
+    }
+  ]
+}
